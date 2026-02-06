@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakhorass | Premium Ayollar Kuylaklari va Moda</title>
+    <meta name="description" content="Bakhorass da zamonaviy va klassik ayollar kuylaklarini kashf eting. Yuqori sifatli materiallar, noyob dizaynlar va o'zgacha uslub.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cream': '#F5F1E8',
+                        'beige': '#E8DFD8',
+                        'taupe': '#8B7D6B',
+                        'dark-brown': '#3A3329',
+                        'light-brown': '#A69B8A',
+                        'soft-black': '#1A1A1A'
+                    },
+                    fontFamily: {
+                        'playfair': ['Playfair Display', 'serif'],
+                        'inter': ['Inter', 'sans-serif']
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-in-out',
+                        'slide-up': 'slideUp 0.6s ease-out',
+                        'float': 'float 3s ease-in-out infinite'
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' }
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' }
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #F5F1E8 0%, #E8DFD8 50%, #A69B8A 100%);
+        }
+        .product-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        .testimonial-card {
+            transition: all 0.4s ease;
+        }
+        .dark-mode {
+            background-color: #1A1A1A;
+            color: #F5F1E8;
+        }
+        .dark-mode .card {
+            background-color: #2D2D2D;
+            color: #F5F1E8;
+        }
+        .dark-mode .text-dark-brown {
+            color: #F5F1E8;
+        }
+    </style>
+</head>
+<body class="bg-cream text-soft-black min-h-screen">
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-sm shadow-sm transition-all duration-300">
+        <div class="container mx-auto px-4 py-4">
+            <nav class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-dark-brown rounded-full"></div>
+                    <h1 class="text-2xl font-bold font-playfair text-dark-brown">Bakhorass</h1>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-dark-brown hover:text-taupe transition-colors duration-300">Bosh sahifa</a>
+                    <a href="#products" class="text-dark-brown hover:text-taupe transition-colors duration-300">Mahsulotlar</a>
+                    <a href="#about" class="text-dark-brown hover:text-taupe transition-colors duration-300">Biz haqimizda</a>
+                    <a href="#gallery" class="text-dark-brown hover:text-taupe transition-colors duration-300">Galereya</a>
+                    <a href="#testimonials" class="text-dark-brown hover:text-taupe transition-colors duration-300">Mijozlar fikrlari</a>
+                    <a href="#contact" class="text-dark-brown hover:text-taupe transition-colors duration-300">Aloqa</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <button id="theme-toggle" class="p-2 rounded-full bg-beige hover:bg-taupe transition-colors duration-300">
+                        <i class="fas fa-moon text-dark-brown"></i>
+                    </button>
+                    <button class="md:hidden text-dark-brown">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient min-h-[90vh] flex items-center relative overflow-hidden">
+        <div class="container mx-auto px-4 py-16">
+            <div class="grid md:grid-cols-2 gap-12 items-center animate-fade-in">
+                <div class="space-y-6 animate-slide-up">
+                    <h1 class="text-5xl md:text-6xl font-playfair font-bold text-dark-brown">
+                        Premium Kuylaklar<br>O'zgacha Uslub
+                    </h1>
+                    <p class="text-xl text-light-brown">
+                        Bakhorass - zamonaviy ayolning shaxsiyati. Har bir kuylak o'ziga xos dizayn, yuqori sifatli materiallar va mukammal tikuvchilik bilan yaratiladi.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#products" class="px-8 py-3 bg-dark-brown text-white rounded-full hover:bg-taupe transition-all duration-300 transform hover:scale-105">
+                            Mahsulotlarni ko'rish
+                        </a>
+                        <a href="#gallery" class="px-8 py-3 border-2 border-dark-brown text-dark-brown rounded-full hover:bg-dark-brown hover:text-white transition-all duration-300">
+                            Galereya
+                        </a>
+                    </div>
+                </div>
+                <div class="relative animate-float">
+                    <div class="absolute -top-6 -right-6 w-72 h-72 bg-beige/50 rounded-full blur-xl"></div>
+                    <img src="https://cdnus.globalso.com/auschalink/Wholesale-Womens-Plus-Size-Clothing-3.jpg" alt="Premium ayollar kuylagi moda surati" class="relative rounded-2xl shadow-2xl w-full max-w-lg mx-auto" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-playfair font-bold text-dark-brown mb-4">Eng Yaxshi Mahsulotlar</h2>
+                <p class="text-light-brown max-w-2xl mx-auto">Har kuni uchun, har bir holat uchun maxsus dizayn qilingan kuylaklar to'plami</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-beige">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.uzum.uz/d3g0fugop562uss356h0/original.jpg" alt="Klassik qora kuylak" class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" loading="lazy">
+                        <span class="absolute top-4 right-4 bg-dark-brown text-white px-3 py-1 rounded-full text-sm">Yangi</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark-brown mb-2">Klassik Qora Kuylak</h3>
+                        <p class="text-light-brown mb-4">Har qanday tantanali tadbir uchun mukammal. Ipak mato, o'ziga xos kesim.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-dark-brown">899,000 so'm</span>
+                            <button class="px-6 py-2 bg-taupe text-white rounded-full hover:bg-dark-brown transition-colors duration-300">
+                                Sotib olish
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-beige">
+                    <div class="relative overflow-hidden">
+                        <img src="https://come4buy.com/cdn/shop/products/1221D.jpg?v=1641731735" alt="Yozgi rang-barang kuylak" class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" loading="lazy">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark-brown mb-2">Yozgi Rang-barang Kuylak</h3>
+                        <p class="text-light-brown mb-4">Yengil paxta mato, rangli naqshlar. Kundalik ish va dam olish uchun.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-dark-brown">549,000 so'm</span>
+                            <button class="px-6 py-2 bg-taupe text-white rounded-full hover:bg-dark-brown transition-colors duration-300">
+                                Sotib olish
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden border border-beige">
+                    <div class="relative overflow-hidden">
+                        <img src="https://www.mytheresa.com/media/1094/1238/100/0a/P01051617.jpg" alt="Tantanalari uzun kuylak" class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110" loading="lazy">
+                        <span class="absolute top-4 right-4 bg-dark-brown text-white px-3 py-1 rounded-full text-sm">Premium</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark-brown mb-2">Tantanalari Uzun Kuylak</h3>
+                        <p class="text-light-brown mb-4">To'y va maxsus tadbirlar uchun. Atlas mato, billur qoplama.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-dark-brown">1,299,000 so'm</span>
+                            <button class="px-6 py-2 bg-taupe text-white rounded-full hover:bg-dark-brown transition-colors duration-300">
+                                Sotib olish
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-cream">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 animate-slide-up">
+                    <h2 class="text-4xl font-playfair font-bold text-dark-brown">Bakhorass Hikoyasi</h2>
+                    <p class="text-lg text-light-brown">
+                        2015 yilda asos solingan Bakhorass, ayollar kuylaklari bo'yicha o'ziga xos uslub va sifatni birlashtirgan brend sifatida boshlangan. Bizning maqsadimiz - har bir ayol o'zini noyob va ozod his qiladigan kiyimlar yaratish.
+                    </p>
+                    <p class="text-lg text-light-brown">
+                        Har bir kuylak mohir ustalar tomonidan qo'lda tikiladi, har bir detalga alohida e'tibor beriladi. Biz faqat yuqori sifatli tabiiy materiallardan foydalanamiz va ekologik toza ishlab chiqarishni qo'llab-quvvatlaymiz.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="text-center p-4 bg-white rounded-xl shadow-sm">
+                            <div class="text-3xl font-bold text-dark-brown">8+</div>
+                            <div class="text-light-brown">Yillik tajriba</div>
+                        </div>
+                        <div class="text-center p-4 bg-white rounded-xl shadow-sm">
+                            <div class="text-3xl font-bold text-dark-brown">5000+</div>
+                            <div class="text-light-brown">Mamnun mijoz</div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <img src="image.png" alt="Bakhorass ustaxonasi va jamoasi" class="rounded-2xl shadow-xl" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-playfair font-bold text-dark-brown mb-4">Mijozlarimiz Fikrlari</h2>
+                <p class="text-light-brown max-w-2xl mx-auto">Bizning mahsulotlarimizdan foydalanayotgan mijozlarimizning sharhlari</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="testimonial-card p-6 bg-cream rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                            <img src="https://picsum.photos/100/100?random=6" alt="Mijoz portreti" loading="lazy">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-dark-brown">Zarina Alimova</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-light-brown italic">"To'yim uchun Bakhorass dan kuylak sotib oldim. Mukammal tikuvchilik va ajoyib material. Barcha mehmonlar maqtashdi!"</p>
+                </div>
+                
+                <div class="testimonial-card p-6 bg-cream rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                            <img src="https://picsum.photos/100/100?random=7" alt="Mijoz portreti" loading="lazy">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-dark-brown">Dilnoza Qodirova</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-light-brown italic">"Kundalik ishim uchun bir nechta kuylaklar sotib oldim. Juda qulay va zamonaviy dizayn. Sifat hech qachon umidsizlikka uchratmadi."</p>
+                </div>
+                
+                <div class="testimonial-card p-6 bg-cream rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                            <img src="https://picsum.photos/100/100?random=8" alt="Mijoz portreti" loading="lazy">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-dark-brown">Madina Yusupova</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-light-brown italic">"Xizmat juda yuqori darajada. O'lchovlarimga moslashtirish xizmati bor, bu juda qulay. Tez orada yana buyurtma beraman."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="py-20 bg-cream">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-playfair font-bold text-dark-brown mb-4">Moda Galereyasi</h2>
+                <p class="text-light-brown max-w-2xl mx-auto">Bizning kuylaklarimizning hayotdagi go'zal lahzalari</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div class="overflow-hidden rounded-xl">
+                    <img src="https://www.afisha.uz/uploads/media/2023/05/c1ceed65829af6e8fbb1170d228e9156_lf.jpg" alt="Moda fotosurati 1" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="overflow-hidden rounded-xl">
+                    <img src="https://uzbekistan.travel/storage/app/media/Otabek/Turli%20xil/Moda/cropped-images/0001089-0-0-0-0-1725004350.jpg" alt="Moda fotosurati 2" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="overflow-hidden rounded-xl">
+                    <img src="https://cdn.flymart.uz/file/hub/file/2023/12/13/2ZUIQTkwHWdUbUBDhEe1NTGp1ax.jpg" alt="Moda fotosurati 3" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="overflow-hidden rounded-xl">
+                    <img src="https://images.uzum.uz/cns5r7v2u18vf2j951mg/original.jpg" alt="Moda fotosurati 4" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-500" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-6">
+                    <h2 class="text-4xl font-playfair font-bold text-dark-brown">Biz bilan bog'laning</h2>
+                    <p class="text-light-brown">Savollaringiz bormi? Bizga yozing yoki to'g'ridan-to'g'ri telefon orqali bog'lanishingiz mumkin.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-full bg-cream flex items-center justify-center">
+                                <i class="fas fa-phone text-dark-brown"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-dark-brown">Telefon</h4>
+                                <a href="tel:+998901234567" class="text-light-brown hover:text-taupe">+998 90 123 45 67</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-full bg-cream flex items-center justify-center">
+                                <i class="fas fa-envelope text-dark-brown"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-dark-brown">Email</h4>
+                                <a href="mailto:info@bakhorass.uz" class="text-light-brown hover:text-taupe">info@bakhorass.uz</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-full bg-cream flex items-center justify-center">
+                                <i class="fas fa-map-marker-alt text-dark-brown"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-dark-brown">Manzil</h4>
+                                <p class="text-light-brown">Samarqand shahri, Toyloq tumani</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex space-x-4">
+                        <a href="https://t.me/+er_aNDDjg14wMzAy" class="w-12 h-12 rounded-full bg-cream flex items-center justify-center hover:bg-taupe transition-colors duration-300">
+                            <i class="fab fa-telegram text-dark-brown text-xl"></i>
+                        </a>
+                        <a href="https://www.instagram.com/bakhorass___/" class="w-12 h-12 rounded-full bg-cream flex items-center justify-center hover:bg-taupe transition-colors duration-300">
+                            <i class="fab fa-instagram text-dark-brown text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="bg-cream p-8 rounded-2xl shadow-lg">
+                    <form id="contact-form" class="space-y-4">
+                        <div>
+                            <label class="block text-dark-brown mb-2">Ismingiz</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg border border-beige focus:border-taupe focus:outline-none transition-colors" required>
+                        </div>
+                        <div>
+                            <label class="block text-dark-brown mb-2">Telefon raqam</label>
+                            <input type="tel" class="w-full px-4 py-3 rounded-lg border border-beige focus:border-taupe focus:outline-none transition-colors" required>
+                        </div>
+                        <div>
+                            <label class="block text-dark-brown mb-2">Xabar</label>
+                            <textarea rows="4" class="w-full px-4 py-3 rounded-lg border border-beige focus:border-taupe focus:outline-none transition-colors" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full px-6 py-3 bg-dark-brown text-white rounded-lg hover:bg-taupe transition-colors duration-300">
+                            Xabar yuborish
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-brown text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-cream rounded-full"></div>
+                        <h3 class="text-2xl font-playfair">Bakhorass</h3>
+                    </div>
+                    <p class="text-beige">Premium ayollar kuylaklari va moda dunyosi</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Tez havolalar</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-beige hover:text-white transition-colors">Bosh sahifa</a></li>
+                        <li><a href="#products" class="text-beige hover:text-white transition-colors">Mahsulotlar</a></li>
+                        <li><a href="#about" class="text-beige hover:text-white transition-colors">Biz haqimizda</a></li>
+                        <li><a href="#gallery" class="text-beige hover:text-white transition-colors">Galereya</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Xizmatlar</h4>
+                    <ul class="space-y-2">
+                        <li class="text-beige">Yetkazib berish</li>
+                        <li class="text-beige">O'lchovlarga moslashtirish</li>
+                        <li class="text-beige">Kiyim maslahati</li>
+                        <li class="text-beige">Qaytarish va almashtirish</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Yangiliklar</h4>
+                    <p class="text-beige mb-4">Yangi kolleksiyalar haqida birinchi bo'lib xabardor bo'ling</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Emailingiz" class="flex-1 px-4 py-2 rounded-l-lg text-dark-brown">
+                        <button class="px-4 py-2 bg-taupe rounded-r-lg hover:bg-light-brown transition-colors">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-beige/30 mt-8 pt-8 text-center text-beige">
+                <p>&copy; 2024 Bakhorass. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Data definitions
+        const products = [
+            {
+                "id": 1,
+                "name": "Klassik Qora Kuylak",
+                "description": "Har qanday tantanali tadbir uchun mukammal. Ipək mato, o'ziga xos kesim.",
+                "price": "899,000 so'm",
+                "image": "https://picsum.photos/400/500?random=2",
+                "tag": "Yangi"
+            },
+            {
+                "id": 2,
+                "name": "Yozgi Rang-barang Kuylak",
+                "description": "Yengil paxta mato, rangli naqshlar. Kundalik ish va dam olish uchun.",
+                "price": "549,000 so'm",
+                "image": "https://picsum.photos/400/500?random=3",
+                "tag": null
+            },
+            {
+                "id": 3,
+                "name": "Tantanalari Uzun Kuylak",
+                "description": "To'y va maxsus tadbirlar uchun. Atlas mato, billur qoplama.",
+                "price": "1,299,000 so'm",
+                "image": "https://picsum.photos/400/500?random=4",
+                "tag": "Premium"
+            }
+        ];
+
+        const testimonials = [
+            {
+                "name": "Zarina Alimova",
+                "comment": "\"To'yim uchun Bakhorass dan kuylak sotib oldim. Mukammal tikuvchilik va ajoyib material. Barcha mehmonlar maqtashdi!\"",
+                "image": "https://picsum.photos/100/100?random=6",
+                "rating": 5
+            },
+            {
+                "name": "Dilnoza Qodirova",
+                "comment": "\"Kundalik ishim uchun bir nechta kuylaklar sotib oldim. Juda qulay va zamonaviy dizayn. Sifat hech qachon umidsizlikka uchratmadi.\"",
+                "image": "https://picsum.photos/100/100?random=7",
+                "rating": 5
+            },
+            {
+                "name": "Madina Yusupova",
+                "comment": "\"Xizmat juda yuqori darajada. O'lchovlarimga moslashtirish xizmati bor, bu juda qulay. Tez orada yana buyurtma beraman.\"",
+                "image": "https://picsum.photos/100/100?random=8",
+                "rating": 5
+            }
+        ];
+
+        // Theme toggle functionality
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeIcon = themeToggle.querySelector('i');
+        
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            
+            if (document.body.classList.contains('dark-mode')) {
+                themeIcon.classList.remove('fa-moon');
+                themeIcon.classList.add('fa-sun');
+                themeToggle.classList.remove('bg-beige');
+                themeToggle.classList.add('bg-taupe');
+            } else {
+                themeIcon.classList.remove('fa-sun');
+                themeIcon.classList.add('fa-moon');
+                themeToggle.classList.remove('bg-taupe');
+                themeToggle.classList.add('bg-beige');
+            }
+        });
+
+        // Navigation smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            
+            // In real application, you would send this data to your server
+            alert('Xabaringiz yuborildi! Tez orada siz bilan bog\'lanamiz.');
+            this.reset();
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('.product-card, .testimonial-card').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('.md\\:hidden');
+        const mobileMenu = document.querySelector('.hidden.md\\:flex');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('flex');
+            mobileMenu.classList.toggle('flex-col');
+            mobileMenu.classList.toggle('absolute');
+            mobileMenu.classList.toggle('top-full');
+            mobileMenu.classList.toggle('left-0');
+            mobileMenu.classList.toggle('right-0');
+            mobileMenu.classList.toggle('bg-white');
+            mobileMenu.classList.toggle('p-4');
+            mobileMenu.classList.toggle('shadow-lg');
+            mobileMenu.classList.toggle('space-y-4');
+        });
+    </script>
+</body>
+</html>
